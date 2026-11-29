@@ -6,7 +6,7 @@ public class MazeProblem {
 
     public static void main(String[] args) {
 
-        System.out.println("Number of Ways to find target in Maze " + mazeCount(4, 3));
+        System.out.println("Number of Ways to find target in Maze " + mazeCount(3, 7));
 
         mazePrint("", 3, 3);
         System.out.println();

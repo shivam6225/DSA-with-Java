@@ -2,7 +2,7 @@
 
 [![Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![Progress](https://img.shields.io/badge/Progress-In%20Progress-brightgreen?style=for-the-badge)](#-curriculum--progress-tracker)
-[![Problems Solved](https://img.shields.io/badge/Programs%20%26%20Problems%20Solved-430+-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](#-curriculum--progress-tracker)
+[![Problems Solved](https://img.shields.io/badge/Programs%20%26%20Problems%20Solved-450+-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](#-curriculum--progress-tracker)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
 > A structured, end-to-end journey to master **Data Structures and Algorithms** using **Java**, covering fundamental logic building, core linear/non-linear data structures, algorithmic paradigms (divide & conquer, greedy, backtracking, dynamic programming), and competitive programming/interview patterns.
@@ -22,14 +22,17 @@
 | **06** | [Sorting Algorithms](#phase-6-sorting-algorithms) | 🔄 In Progress | 37 (4 core + 33 questions) | [`sorting/`](./sorting/) |
 | **07** | [Strings & Pattern Matching](#phase-7-strings--stringbuilder) | 🔄 In Progress | 58 (13 core + 45 questions) | [`strings/`](./strings/) |
 | **08** | [Math & Bit Manipulation](#phase-8-math--bit-manipulation) | 🔄 In Progress | 16 (16 core) | `bitwise/` & `maths/` |
-| **09** | [Recursion & Backtracking](#phase-9-recursion--backtracking) | 🔄 In Progress | 50 (35 core + 15 questions) | [`recursion/`](./recursion/) |
+| **09** | [Recursion & Backtracking](#phase-9-recursion--backtracking) | 🔄 In Progress | 56 (35 core + 21 questions) | [`recursion/`](./recursion/) |
 | **10** | [Object-Oriented Programming (OOP)](#phase-10-object-oriented-programming-oop-for-dsa) | ✅ Completed | 68 (68 core) | [`oop/`](./oop/) |
+| **10.5** | [File Handling & Java I/O Streams](#phase-105-file-handling--java-io-streams) | ✅ Completed | 3 (3 core) | [`file-handling/`](./file-handling/) |
 | **11** | [Linked Lists](#phase-11-linked-lists) | 🔄 In Progress | 19 (6 core + 13 questions) | [`linkedlist/`](./linkedlist/) |
 | **12** | [Stacks & Queues](#phase-12-stacks--queues) | 🔄 In Progress | 16 (10 core + 6 questions) | [`stack-queue/`](./stack-queue/) |
-| **13** | [Trees & Binary Search Trees](#phase-13-trees--binary-search-trees-bst) | 🔄 In Progress | 8 (8 core implementations) | [`trees/`](./trees/) |
+| **13** | [Trees & Binary Search Trees](#phase-13-trees--binary-search-trees-bst) | 🔄 In Progress | 16 (8 core + 8 questions) | [`trees/`](./trees/) |
 | **14** | [Heaps & Priority Queues](#phase-14-heaps--priority-queues) | ⏳ Upcoming | 0 | `heaps/` |
 | **15** | [Hash Maps & Hash Sets](#phase-15-hash-maps--hash-sets) | ⏳ Upcoming | 0 | `hashing/` |
-| **16** | [Graphs & Graph Algorithms](#phase-16-graphs--graph-algorithms) | ⏳ Upcoming | 0 | `graphs/` |
+| **16** | [Graphs & Graph Algorithms](#phase-16-graphs--graph-algorithms) | 🔄 In Progress | 5 (2 core + 3 traversals) | [`graphs/`](./graphs/) |
+| **17** | [Dynamic Programming (DP)](#phase-17-dynamic-programming-dp) | ⏳ Upcoming | 0 | `dynamic-programming/` |
+| **18** | [Advanced Data Structures (Trie, DSU, Segment Tree)](#phase-18-advanced-data-structures) | ⏳ Upcoming | 0 | `advanced-dsa/` |
 | **17** | [Dynamic Programming (DP)](#phase-17-dynamic-programming-dp) | ⏳ Upcoming | 0 | `dynamic-programming/` |
 | **18** | [Advanced Data Structures (Trie, DSU, Segment Tree)](#phase-18-advanced-data-structures) | ⏳ Upcoming | 0 | `advanced-dsa/` |
 
@@ -439,6 +442,12 @@
 - [x] [Letter Tile Possibilities (LeetCode 1079)](./recursion/questions/LetterTilePossibilities.java)
 - [x] [Find Kth Bit in Nth Binary String (LeetCode 1545)](./recursion/questions/FindKthBitInNthBinaryString.java)
 - [x] [Minimum Non-Zero Product of the Array Elements (LeetCode 1969)](./recursion/questions/MinimumNonZeroProductOfArrayElements.java)
+- [x] [N-Queens (LeetCode 51)](./recursion/questions/NQueens.java)
+- [x] [N-Queens II (LeetCode 52)](./recursion/questions/NQueensII.java)
+- [x] [Unique Paths (LeetCode 62)](./recursion/questions/UniquePaths.java)
+- [x] [Target Sum (LeetCode 494)](./recursion/questions/TargetSum.java)
+- [x] [Unique Paths III (LeetCode 980)](./recursion/questions/UniquePathIII.java)
+- [x] [Sudoku Solver (LeetCode 37)](./recursion/questions/SudokoSolver.java)
 - [x] [Dice Throw Problem (Ways to get target sum)](./recursion/questions/DiceProblem.java)
 
 #### 📘 Classic Backtracking Problems
@@ -478,6 +487,16 @@
 - [x] Exception Handling (`try`, `catch`, `finally`, `throw`, `throws`, Custom Exceptions) ([`ExceptionHandling/`](./oop/ExceptionHandling/))
 - [x] Collections Framework Architecture & Enums ([`collections/`](./oop/collections/), [`enumsExamples/`](./oop/enumsExamples/))
 - [x] Large Numbers: `BigInteger`, `BigDecimal` & Large Factorials ([`BigDecimalExamples.java`](./oop/LargeNumbers/BigDecimalExamples.java), [`FactorialBigInteger.java`](./oop/LargeNumbers/FactorialBigInteger.java), [`Main.java`](./oop/LargeNumbers/Main.java))
+
+---
+
+### Phase 10.5: File Handling & Java I/O Streams
+*Location: [`file-handling/`](./file-handling/)*
+
+#### 📘 Core Concepts & Implementations
+- [x] Character & Byte Input Streams: `InputStreamReader`, `FileReader`, `BufferedReader` ([`FileHandling.java`](./file-handling/FileHandling.java))
+- [x] Character & Byte Output Streams: `OutputStream`, `OutputStreamWriter`, `BufferedWriter`, `FileWriter` ([`FileHandlingWriter.java`](./file-handling/FileHandlingWriter.java))
+- [x] File Operations: File Creation, Appending with `FileWriter`, Reading with `BufferedReader`, File Deletion ([`FileHandle.java`](./file-handling/FileHandle.java))
 
 ---
 
@@ -544,8 +563,17 @@
 - [x] Self-Balancing AVL Tree (Height calculations, balance factors, left rotation, right rotation, LL/RR/LR/RL rebalancing) ([`AVL.java`](./trees/AVLTrees/AVL.java), [`Main.java`](./trees/AVLTrees/Main.java))
 - [x] Segment Tree (Interval & range sum queries, leaf/internal nodes, point updates in $O(\log N)$) ([`Segment.java`](./trees/SegmentTrees/Segment.java), [`Main.java`](./trees/SegmentTrees/Main.java))
 
+#### 📝 Practice Questions (BFS & Level Order Patterns)
+- [x] [Binary Tree Level Order Traversal (LeetCode 102)](./trees/questions/BinaryTreeLevelOrderTraversal.java)
+- [x] [Binary Tree Zigzag Level Order Traversal (LeetCode 103)](./trees/questions/BinaryTreeZigZagLevelOrderTraversal.java)
+- [x] [Binary Tree Level Order Traversal II (LeetCode 107)](./trees/questions/BinaryTreeLevelOrderTraversalII.java)
+- [x] [Populating Next Right Pointers in Each Node (LeetCode 116)](./trees/questions/PopulatingNextPointersInEachNode.java)
+- [x] [Binary Tree Right Side View (LeetCode 199)](./trees/questions/BinaryTreeRightSideView.java)
+- [x] [Average of Levels in Binary Tree (LeetCode 637)](./trees/questions/AverageOfLevelsInBinaryTree.java)
+- [x] [Cousins in Binary Tree (LeetCode 993)](./trees/questions/CousinsInBinaryTree.java)
+- [x] [Level Order Successor of a Node in Binary Tree](./trees/questions/LevelOrderSuccessor.java)
+
 #### ⏳ Upcoming Tree Patterns & Problems
-- [ ] Binary Tree Traversals & Views (BFS Level-order, Zig-zag, Vertical, Left/Right/Top/Bottom Views)
 - [ ] Diameter, Maximum Path Sum & Lowest Common Ancestor (LCA)
 - [ ] BST Validation, Delete Node in BST, In-order Successor/Predecessor
 - [ ] Construct BST from Preorder / Sorted Array & Flatten BST to Sorted List
@@ -575,11 +603,16 @@
 ---
 
 ### Phase 16: Graphs & Graph Algorithms
-*Location: `graphs/`*
-- [ ] Graph Representation: Adjacency Matrix vs Adjacency List
-- [ ] Graph Traversals:
-  - [ ] Breadth-First Search (BFS)
-  - [ ] Depth-First Search (DFS)
+*Location: [`graphs/`](./graphs/)*
+
+#### 📘 Core Implementations & Traversals
+- [x] Graph Representation: Unweighted Adjacency List ([`AdjacencyList.java`](./graphs/CreateGraph/AdjacencyList.java))
+- [x] Graph Representation: Weighted Adjacency List with Edge Weights ([`AdjacencyListWeighted.java`](./graphs/CreateGraph/AdjacencyListWeighted.java))
+- [x] Breadth-First Search (BFS) Traversal ([`BFS.java`](./graphs/traversal/BFS.java))
+- [x] Depth-First Search (DFS) Traversal ([`DFS.java`](./graphs/traversal/DFS.java))
+- [x] All Paths from Source to Target via DFS Backtracking ([`AllPathsFromSrcToTgt.java`](./graphs/traversal/AllPathsFromSrcToTgt.java))
+
+#### ⏳ Upcoming Graph Patterns & Algorithms
 - [ ] Cycle Detection:
   - [ ] Undirected Graph (BFS & DFS)
   - [ ] Directed Graph (DFS & Kahn's Algorithm / BFS)
@@ -941,7 +974,7 @@ DSA-with-Java/
 │   ├── FindSqrtofNumberWithPrecision.java
 │   ├── GCD_LCM.java
 │   └── PrimeNumberOrNot.java
-├── recursion/                                          # Recursion trees, arrays, patterns, sorting & backtracking (50)
+├── recursion/                                          # Recursion trees, arrays, patterns, sorting & backtracking (56)
 │   ├── Arrays/
 │   │   ├── CheckWhetherArrayIsSorted.java
 │   │   ├── LinearSearchUsingRecursion.java
@@ -987,12 +1020,17 @@ DSA-with-Java/
 │   │   ├── LetterCombinationsOfPhoneNumberConcept.java
 │   │   ├── LetterTilePossibilities.java                # LeetCode 1079
 │   │   ├── MinimumNonZeroProductOfArrayElements.java   # LeetCode 1969
+│   │   ├── NQueens.java                                # LeetCode 51
+│   │   ├── NQueensII.java                              # LeetCode 52
 │   │   ├── NumberOfStepsToReduceNumberToZero.java      # LeetCode 1342
 │   │   ├── PowerOfFour.java                            # LeetCode 342
 │   │   ├── PowerOfThree.java                           # LeetCode 326
 │   │   ├── PowerOfTwo.java                             # LeetCode 231
 │   │   ├── ReverseString.java                          # LeetCode 344
-│   │   ├── SudokuSolver.java                           # LeetCode 37
+│   │   ├── SudokoSolver.java                           # LeetCode 37
+│   │   ├── TargetSum.java                              # LeetCode 494
+│   │   ├── UniquePathIII.java                          # LeetCode 980
+│   │   ├── UniquePaths.java                            # LeetCode 62
 │   │   └── powxandn.java                               # LeetCode 50
 │   └── strings/
 │       ├── Permutation.java
@@ -1090,6 +1128,11 @@ DSA-with-Java/
 │       ├── InnerClass.java
 │       ├── Main.java
 │       └── StaticInitialize.java
+├── file-handling/                                      # Java I/O Streams, File Reader/Writer operations (3)
+│   ├── FileHandle.java
+│   ├── FileHandling.java
+│   ├── FileHandlingWriter.java
+│   └── note.txt
 ├── linkedlist/                                         # Singly, Doubly, Circular & LeetCode problems (19)
 │   ├── CircularLL/
 │   │   ├── CLL.java
@@ -1132,7 +1175,7 @@ DSA-with-Java/
 │       ├── LargestRectangleInHistogram.java            # LeetCode 84
 │       ├── MinimumAddToMakeValidParentheses.java       # LeetCode 921
 │       └── ValidParentheses.java                       # LeetCode 20
-├── trees/                                              # Binary Tree, BST, AVL & Segment Trees (8)
+├── trees/                                              # Binary Tree, BST, AVL, Segment Tree & questions (16)
 │   ├── AVLTrees/
 │   │   ├── AVL.java
 │   │   └── Main.java
@@ -1142,12 +1185,28 @@ DSA-with-Java/
 │   ├── BinaryTree/
 │   │   ├── BinaryTree.java
 │   │   └── Main.java
-│   └── SegmentTrees/
-│       ├── Main.java
-│       └── Segment.java
+│   ├── SegmentTrees/
+│   │   ├── Main.java
+│   │   └── Segment.java
+│   └── questions/
+│       ├── AverageOfLevelsInBinaryTree.java            # LeetCode 637
+│       ├── BinaryTreeLevelOrderTraversal.java          # LeetCode 102
+│       ├── BinaryTreeLevelOrderTraversalII.java        # LeetCode 107
+│       ├── BinaryTreeRightSideView.java                # LeetCode 199
+│       ├── BinaryTreeZigZagLevelOrderTraversal.java    # LeetCode 103
+│       ├── CousinsInBinaryTree.java                    # LeetCode 993
+│       ├── LevelOrderSuccessor.java
+│       └── PopulatingNextPointersInEachNode.java       # LeetCode 116
 ├── heaps/                              # Min/Max heap, PriorityQueue, two-heaps
 ├── hashing/                            # HashMaps, HashSets & prefix sum patterns
-├── graphs/                             # BFS, DFS, Dijkstra, MST, TopoSort
+├── graphs/                                             # Graph representations, BFS, DFS & all paths (5)
+│   ├── CreateGraph/
+│   │   ├── AdjacencyList.java                          # Unweighted Adjacency List
+│   │   └── AdjacencyListWeighted.java                  # Weighted Adjacency List
+│   └── traversal/
+│       ├── AllPathsFromSrcToTgt.java                   # All paths from source to target
+│       ├── BFS.java                                    # Breadth-First Search
+│       └── DFS.java                                    # Depth-First Search
 ├── dynamic-programming/                # 1D, 2D, Knapsack, LCS, LIS, MCM
 └── advanced-dsa/                       # Trie, DSU, Segment Tree
 ```
@@ -1202,12 +1261,13 @@ java questions.SearchInRotatedSortedArray
 | Arrays | 36 | 27 | 8 | 1 |
 | Conditionals/Loops | 1 | 1 | 0 | 0 |
 | Linked Lists | 13 | 7 | 5 | 1 |
-| Recursion | 16 | 7 | 8 | 1 |
+| Recursion | 22 | 7 | 10 | 5 |
 | Searching | 37 | 17 | 15 | 5 |
 | Sorting | 33 | 25 | 7 | 1 |
 | Stacks & Queues | 6 | 3 | 1 | 2 |
 | Strings | 45 | 23 | 19 | 3 |
-| **Total** | **187** | **110** | **63** | **14** |
+| Trees | 7 | 2 | 5 | 0 |
+| **Total** | **200** | **112** | **70** | **18** |
 
 ### 📋 Detailed Questions List
 
@@ -1229,16 +1289,20 @@ java questions.SearchInRotatedSortedArray
 | 33 | [Search in Rotated Sorted Array](./searching/binary_search/questions/SearchInRotatedSortedArray.java) | Medium 🟡 | Searching | [Solution](./searching/binary_search/questions/SearchInRotatedSortedArray.java) |
 | 34 | [Find First and Last Position of Element in Sorted Array](./searching/binary_search/questions/FirstLastPositionOfElementInSortedArray.java) | Medium 🟡 | Searching | [Solution](./searching/binary_search/questions/FirstLastPositionOfElementInSortedArray.java) |
 | 35 | [Search Insert Position](./searching/binary_search/questions/SearchInsertPosition.java) | Easy 🟢 | Searching | [Solution](./searching/binary_search/questions/SearchInsertPosition.java) |
+| 37 | [Sudoku Solver](./recursion/questions/SudokoSolver.java) | Hard 🔴 | Recursion | [Solution](./recursion/questions/SudokoSolver.java) |
 | 37 | [Sudoku Solver](./recursion/BackTracking/SudokuSolver.java) | Hard 🔴 | Recursion | [Solution](./recursion/BackTracking/SudokuSolver.java) |
 | 39 | [Combination Sum](./recursion/questions/CombinationSum.java) | Medium 🟡 | Recursion | [Solution](./recursion/questions/CombinationSum.java) |
 | 40 | [Combination Sum II](./recursion/questions/CombinationSumII.java) | Medium 🟡 | Recursion | [Solution](./recursion/questions/CombinationSumII.java) |
 | 41 | [First Missing Positive](./sorting/questions/FirstMissingPositive.java) | Hard 🔴 | Sorting | [Solution](./sorting/questions/FirstMissingPositive.java) |
 | 50 | [Pow(x, n)](./recursion/questions/powxandn.java) | Medium 🟡 | Recursion | [Solution](./recursion/questions/powxandn.java) |
+| 51 | [N-Queens](./recursion/questions/NQueens.java) | Hard 🔴 | Recursion | [Solution](./recursion/questions/NQueens.java) |
+| 52 | [N-Queens II](./recursion/questions/NQueensII.java) | Hard 🔴 | Recursion | [Solution](./recursion/questions/NQueensII.java) |
 | 53 | [Maximum Subarray](./arrays/questions/MaximumSubArray.java) | Medium 🟡 | Arrays | [Solution](./arrays/questions/MaximumSubArray.java) |
 | 54 | [Spiral Matrix I](./arrays/questions/SpiralMatrix.java) | Medium 🟡 | Arrays | [Solution](./arrays/questions/SpiralMatrix.java) |
 | 58 | [Length of Last Word](./strings/questions/LengthOfLastWord.java) | Easy 🟢 | Strings | [Solution](./strings/questions/LengthOfLastWord.java) |
 | 59 | [Spiral Matrix II](./arrays/questions/SpiralMatrixII.java) | Medium 🟡 | Arrays | [Solution](./arrays/questions/SpiralMatrixII.java) |
 | 61 | [Rotate List](./linkedlist/questions/RotateList.java) | Medium 🟡 | Linked Lists | [Solution](./linkedlist/questions/RotateList.java) |
+| 62 | [Unique Paths](./recursion/questions/UniquePaths.java) | Medium 🟡 | Recursion | [Solution](./recursion/questions/UniquePaths.java) |
 | 65 | [Valid Number](./strings/questions/ValidNumber.java) | Hard 🔴 | Strings | [Solution](./strings/questions/ValidNumber.java) |
 | 66 | [Plus One](./arrays/questions/PlusOne.java) | Easy 🟢 | Arrays | [Solution](./arrays/questions/PlusOne.java) |
 | 69 | [Sqrt(x)](./searching/binary_search/questions/Sqrt_x_.java) | Easy 🟢 | Searching | [Solution](./searching/binary_search/questions/Sqrt_x_.java) |
@@ -1250,6 +1314,10 @@ java questions.SearchInRotatedSortedArray
 | 84 | [Largest Rectangle in Histogram](./stack-queue/questions/LargestRectangleInHistogram.java) | Hard 🔴 | Stacks & Queues | [Solution](./stack-queue/questions/LargestRectangleInHistogram.java) |
 | 88 | [Merge Sorted Array](./sorting/questions/MergeSortedArrays.java) | Easy 🟢 | Sorting | [Solution](./sorting/questions/MergeSortedArrays.java) |
 | 92 | [Reverse Linked List II](./linkedlist/questions/ReverseLinkedListII.java) | Medium 🟡 | Linked Lists | [Solution](./linkedlist/questions/ReverseLinkedListII.java) |
+| 102 | [Binary Tree Level Order Traversal](./trees/questions/BinaryTreeLevelOrderTraversal.java) | Medium 🟡 | Trees | [Solution](./trees/questions/BinaryTreeLevelOrderTraversal.java) |
+| 103 | [Binary Tree Zigzag Level Order Traversal](./trees/questions/BinaryTreeZigZagLevelOrderTraversal.java) | Medium 🟡 | Trees | [Solution](./trees/questions/BinaryTreeZigZagLevelOrderTraversal.java) |
+| 107 | [Binary Tree Level Order Traversal II](./trees/questions/BinaryTreeLevelOrderTraversalII.java) | Medium 🟡 | Trees | [Solution](./trees/questions/BinaryTreeLevelOrderTraversalII.java) |
+| 116 | [Populating Next Right Pointers in Each Node](./trees/questions/PopulatingNextPointersInEachNode.java) | Medium 🟡 | Trees | [Solution](./trees/questions/PopulatingNextPointersInEachNode.java) |
 | 125 | [Check if String is Palindrome or Not](./strings/questions/CheckIfStringPalindromeOrNot.java) | Easy 🟢 | Strings | [Solution](./strings/questions/CheckIfStringPalindromeOrNot.java) |
 | 125 | [Valid Palindrome](./strings/questions/ValidPalindrome.java) | Easy 🟢 | Strings | [Solution](./strings/questions/ValidPalindrome.java) |
 | 141 | [Linked List Cycle](./linkedlist/questions/LinkedListCycleI.java) | Easy 🟢 | Linked Lists | [Solution](./linkedlist/questions/LinkedListCycleI.java) |
@@ -1264,6 +1332,7 @@ java questions.SearchInRotatedSortedArray
 | 179 | [Largest Number](./sorting/questions/LargestNumber.java) | Medium 🟡 | Sorting | [Solution](./sorting/questions/LargestNumber.java) |
 | 186 | [Reverse Words in a String II](./strings/questions/ReverseWordsInAStringII.java) | Medium 🟡 | Strings | [Solution](./strings/questions/ReverseWordsInAStringII.java) |
 | 189 | [Rotate Array](./arrays/questions/RotateArray.java) | Medium 🟡 | Arrays | [Solution](./arrays/questions/RotateArray.java) |
+| 199 | [Binary Tree Right Side View](./trees/questions/BinaryTreeRightSideView.java) | Medium 🟡 | Trees | [Solution](./trees/questions/BinaryTreeRightSideView.java) |
 | 202 | [Happy Number](./linkedlist/questions/HappyNumber.java) | Easy 🟢 | Linked Lists | [Solution](./linkedlist/questions/HappyNumber.java) |
 | 206 | [Reverse Linked List](./linkedlist/questions/ReverseLinkedList.java) | Easy 🟢 | Linked Lists | [Solution](./linkedlist/questions/ReverseLinkedList.java) |
 | 216 | [Combination Sum III](./recursion/questions/CombinationSumIII.java) | Medium 🟡 | Recursion | [Solution](./recursion/questions/CombinationSumIII.java) |
@@ -1293,6 +1362,7 @@ java questions.SearchInRotatedSortedArray
 | 442 | [Find All Duplicates in an Array](./sorting/questions/FindAllDuplicatesInArray.java) | Medium 🟡 | Sorting | [Solution](./sorting/questions/FindAllDuplicatesInArray.java) |
 | 448 | [Find All Numbers Disappeared in an Array](./sorting/questions/FindNumbersDisapperedInArray.java) | Easy 🟢 | Sorting | [Solution](./sorting/questions/FindNumbersDisapperedInArray.java) |
 | 455 | [Assign Cookies](./sorting/questions/AssignCookies.java) | Easy 🟢 | Sorting | [Solution](./sorting/questions/AssignCookies.java) |
+| 494 | [Target Sum](./recursion/questions/TargetSum.java) | Medium 🟡 | Recursion | [Solution](./recursion/questions/TargetSum.java) |
 | 509 | [Fibonacci Number](./recursion/questions/FibonacciNumber.java) | Easy 🟢 | Recursion | [Solution](./recursion/questions/FibonacciNumber.java) |
 | 539 | [Minimum Time Difference](./strings/questions/MinimumTimeDifference.java) | Medium 🟡 | Strings | [Solution](./strings/questions/MinimumTimeDifference.java) |
 | 540 | [Single Element in a Sorted Array](./searching/binary_search/questions/SingleElementInSortedArray.java) | Medium 🟡 | Searching | [Solution](./searching/binary_search/questions/SingleElementInSortedArray.java) |
@@ -1301,6 +1371,7 @@ java questions.SearchInRotatedSortedArray
 | 561 | [Array Partition](./sorting/questions/ArrayPartition.java) | Easy 🟢 | Sorting | [Solution](./sorting/questions/ArrayPartition.java) |
 | 566 | [Reshape the Matrix](./arrays/questions/ReshapeTheMatrix.java) | Easy 🟢 | Arrays | [Solution](./arrays/questions/ReshapeTheMatrix.java) |
 | 628 | [Maximum Product of Three Numbers](./sorting/questions/MaximumProductOfThreeNumbers.java) | Easy 🟢 | Sorting | [Solution](./sorting/questions/MaximumProductOfThreeNumbers.java) |
+| 637 | [Average of Levels in Binary Tree](./trees/questions/AverageOfLevelsInBinaryTree.java) | Easy 🟢 | Trees | [Solution](./trees/questions/AverageOfLevelsInBinaryTree.java) |
 | 645 | [Set Mismatch](./sorting/questions/SetMismatch.java) | Easy 🟢 | Sorting | [Solution](./sorting/questions/SetMismatch.java) |
 | 657 | [Robot Return to Origin](./strings/questions/RobustReturnToOrigin.java) | Easy 🟢 | Strings | [Solution](./strings/questions/RobustReturnToOrigin.java) |
 | 680 | [Valid Palindrome II](./strings/questions/ValidPalindromeII.java) | Easy 🟢 | Strings | [Solution](./strings/questions/ValidPalindromeII.java) |
@@ -1325,7 +1396,9 @@ java questions.SearchInRotatedSortedArray
 | 925 | [Long Pressed Name](./strings/questions/LongPressedName.java) | Easy 🟢 | Strings | [Solution](./strings/questions/LongPressedName.java) |
 | 976 | [Largest Perimeter Triangle](./sorting/questions/LargestPerimeterOfTriangle.java) | Easy 🟢 | Sorting | [Solution](./sorting/questions/LargestPerimeterOfTriangle.java) |
 | 977 | [Squares of a Sorted Array](./sorting/questions/SquaresOfSortedArray.java) | Easy 🟢 | Sorting | [Solution](./sorting/questions/SquaresOfSortedArray.java) |
+| 980 | [Unique Paths III](./recursion/questions/UniquePathIII.java) | Hard 🔴 | Recursion | [Solution](./recursion/questions/UniquePathIII.java) |
 | 989 | [Add to Array-Form of Integer](./arrays/questions/AddToArrayFormInteger.java) | Medium 🟡 | Arrays | [Solution](./arrays/questions/AddToArrayFormInteger.java) |
+| 993 | [Cousins in Binary Tree](./trees/questions/CousinsInBinaryTree.java) | Easy 🟢 | Trees | [Solution](./trees/questions/CousinsInBinaryTree.java) |
 | 1011 | [Capacity To Ship Packages Within D Days](./searching/binary_search/questions/CapacityToShipPackageWithinDDays.java) | Medium 🟡 | Searching | [Solution](./searching/binary_search/questions/CapacityToShipPackageWithinDDays.java) |
 | 1023 | [Camelcase Matching](./strings/questions/CamelCaseMatching.java) | Medium 🟡 | Strings | [Solution](./strings/questions/CamelCaseMatching.java) |
 | 1051 | [Height Checker](./sorting/questions/HeightChecker.java) | Easy 🟢 | Sorting | [Solution](./sorting/questions/HeightChecker.java) |

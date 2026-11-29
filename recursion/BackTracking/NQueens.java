@@ -2,7 +2,7 @@ package BackTracking;
 
 public class NQueens {
     public static void main(String[] args) {
-        int n = 5;
+        int n = 4;
         boolean[][] board = new boolean[n][n];
 
         System.out.println("Number of ways to place Queens: " +queens(board,0));
