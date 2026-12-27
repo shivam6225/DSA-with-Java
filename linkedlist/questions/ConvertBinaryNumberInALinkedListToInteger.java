@@ -1,0 +1,23 @@
+package questions;
+
+public class ConvertBinaryNumberInALinkedListToInteger {
+
+    public class ListNode {
+        int val;
+        ListNode next;
+        ListNode() {}
+        ListNode(int val) { this.val = val; }
+    }
+    class Solution {
+        public int getDecimalValue(ListNode head) {
+            int num=0;
+
+            while(head!=null){
+                num=num*2+head.val;
+                head=head.next;
+            }
+
+            return num;
+        }
+    }
+}
