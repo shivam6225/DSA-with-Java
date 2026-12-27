@@ -1588,6 +1588,7 @@ java questions.SearchInRotatedSortedArray
 | 1331 | [Rank Transform of an Array](./sorting/questions/RankTransformOfAnArray.java) | Easy 🟢 | Sorting | [Solution](./sorting/questions/RankTransformOfAnArray.java) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](./recursion/questions/NumberOfStepsToReduceNumberToZero.java) | Easy 🟢 | Recursion | [Solution](./recursion/questions/NumberOfStepsToReduceNumberToZero.java) |
 | 1344 | [Angle Between Hands of a Clock](./maths/questions/AngleBetweenHandsOfClock.java) | Medium 🟡 | Maths | [Solution](./maths/questions/AngleBetweenHandsOfClock.java) |
+| 1344 | [Angle Between Hands of a Clock](./maths/questions/AngleBetweenHandsOfClock.java) | Medium 🟡 | Maths | [Solution](./maths/questions/AngleBetweenHandsOfClock.java) |
 | 1346 | [Check If N and Its Double Exist](./searching/linear_search/questions/CheckIfNandItsDoubleExists.java) | Easy 🟢 | Searching | [Solution](./searching/linear_search/questions/CheckIfNandItsDoubleExists.java) |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](./searching/binary_search/questions/CountNegativeNumbersInSortedMatrix.java) | Easy 🟢 | Searching | [Solution](./searching/binary_search/questions/CountNegativeNumbersInSortedMatrix.java) |
 | 1356 | [Sort Integers by The Number of 1 Bits](./sorting/questions/SortIntegersByNumberOf1Bits.java) | Easy 🟢 | Sorting | [Solution](./sorting/questions/SortIntegersByNumberOf1Bits.java) |
